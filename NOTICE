@@ -1,0 +1,11 @@
+webtrainer-core
+Copyright 2026 Webfold AI and webtrainer-core contributors.
+(Copyright holder line to be confirmed by the repository owner.)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Preview build: research code, not published to crates.io, no stability, compatibility
+or support guarantee, results not peer reviewed.
+
+This crate is a Rust port of definitions from a Lean formalisation; the licence of that
+source is UNVERIFIED. See ATTRIBUTION.md for priors, algorithms and open provenance items.

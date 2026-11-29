@@ -120,7 +120,7 @@ pub fn q_code(x: f64, inv_scale: f64, nmax: u32) -> i64 {
 }
 
 /// Uniform quantization — levels spaced evenly on `[-absmax, absmax]`. The baseline the Lloyd
-/// codebook beats (measured 1121× worse at ternary, per `Song.BoostKernel`'s own doc comment) —
+/// codebook beats (reported 1121× worse at ternary in the Lean source's own doc comment; not re-measured here, no receipt) —
 /// kept only so [`cb_quant`] has something to be measured against, not a recommended path.
 /// `Song.BoostKernel.qGrad`.
 #[must_use]
@@ -163,7 +163,7 @@ pub fn lloyd_step(xs: &[f64], c: &[f64]) -> Vec<f64> {
 }
 
 /// Fit a `k`-level codebook to `xs` by iterating [`lloyd_step`] from an evenly-spaced initial
-/// guess. Centroids land where the gradient mass actually is (data-fit, not uniform) — measured:
+/// guess. Centroids land where the gradient mass actually is (data-fit, not uniform) — reported, not re-measured here (no receipt):
 /// ternary Lloyd matches 8-bit-uniform accuracy. `Song.BoostKernel.lloydFit`.
 ///
 /// # Panics
