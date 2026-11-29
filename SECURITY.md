@@ -6,6 +6,7 @@ callers feeding non-finite floats into the quantisers.
 
 ## Reporting a vulnerability
 
+Contact: `security@webfold.ai`, or use GitHub private vulnerability reporting as described below.
 Use GitHub's private vulnerability reporting: the **Security** tab of this repository, then **Report a
 vulnerability**. Please do not open a public issue for a suspected vulnerability.
 
