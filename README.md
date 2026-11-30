@@ -1,5 +1,7 @@
 # webtrainer-core
 
+![webtrainer-core](assets/social-card.png)
+
 > **Preview build.** Research code, not published to crates.io (`publish = false`), no stability, compatibility or support guarantee, results not peer reviewed.
 
 The order-free, integer-grid gradient exchange, in Rust: a count monoid over quantised
